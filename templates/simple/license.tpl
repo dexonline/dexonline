@@ -90,11 +90,9 @@
   În cazul în care doriți să preluați definiții din <em>dexonline</em>, licența ODbL vă obligă la două lucruri:
 
   <ol>
-    <li><b>Distribuirea în condiții identice</b>: să oferiți mai departe aceste definiții și modificările asupra lor sub
-      licența ODbL sau o licență compatibilă.</li>
-    <li><b>Atribuirea</b>: să menționați sursa datelor, adică  să includeți nota de copyright aflată la sfârșitul fiecărei
-      pagini din <i>dexonline</i>, inclusiv URL-ul https://dexonline.ro (sub formă de link) pe orice pagină unde sunt
-      folosite definițiile preluate de la dexonline.</li>
+    <li>Să oferiți mai departe aceste definiții și modificările asupra lor sub licența ODbL sau o licență compatibilă.</li>
+    <li>Să menționați sursa datelor, adică  să includeți nota de copyright aflată la sfârșitul fiecărei pagini din <i>dexonline</i>,
+      inclusiv URL-ul https://dexonline.ro (sub formă de link) pe orice pagină unde sunt folosite definițiile preluate de la dexonline.</li>
   </ol>
 
   Am considerat necesar să avem această licență pe definiții:

@@ -42,7 +42,7 @@
   </table>
   <br>
 
-  <h3>Pentru restul dicționarelor</h3>
+  <h3>Pentru dicționare cu drept de redistribuire</h3>
 
   <p>Copyright © 2004-{$currentYear} dexonline</p>
   <p>

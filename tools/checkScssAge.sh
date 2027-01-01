@@ -16,7 +16,7 @@ function error {
 }
 
 cd `dirname $0`
-CWD=`pwd`
+CWD=$(pwd)
 ROOT_DIR=`dirname $CWD`
 cd $ROOT_DIR
 
